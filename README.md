@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm Devansh Sharma 👋</h1>
+<h1 align="center">Hi, I'm Devansh Sharma</h1>
 
 <p align="center">
   <b>Student Developer</b> · Java · Python · AI Projects
@@ -11,14 +11,14 @@
 
 ---
 
-### 🚀 Featured Projects
+### Featured Projects
 
 | Project | What it does | Tech |
 |---|---|---|
 | **[Resume Parser AI](https://github.com/devansh-sharma5002/resume-parser-ai)** | AI-based resume parsing and screening system | Python |
 | **[Railway Ticket Booking Management System](https://github.com/devansh-sharma5002/Railway-Ticket-Booking-Management-System)** | Desktop booking system with multi-passenger booking, waiting-list promotion, PNR lookup and e-ticket export | Java · Swing · MySQL · JDBC |
 
-### 🛠️ Skills
+### Skills
 
 <p>
   <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
@@ -28,16 +28,15 @@
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
 </p>
 
-### 🌱 Currently
+### Currently
 
 - Building projects with **Java** and **Python**
 - Exploring **AI-based tools** for real-world problems
 - Improving problem solving and clean code, one project at a time
 
-### 📫 Connect
+### Connect
 
 - GitHub: [@devansh-sharma5002](https://github.com/devansh-sharma5002)
-- Instagram: @devanshksharma5002
 
 <p align="center">
   <i>“Learn by building. Ship, improve, repeat.”</i>
