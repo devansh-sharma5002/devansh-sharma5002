@@ -17,7 +17,6 @@
 |---|---|---|
 | **[Resume Parser AI](https://github.com/devansh-sharma5002/resume-parser-ai)** | AI-based resume parsing and screening system | Python |
 | **[Railway Ticket Booking Management System](https://github.com/devansh-sharma5002/Railway-Ticket-Booking-Management-System)** | Desktop booking system with multi-passenger booking, waiting-list promotion, PNR lookup and e-ticket export | Java · Swing · MySQL · JDBC |
-| **[Java Practice](https://github.com/devansh-sharma5002/Java-Practice)** | My Java programming practice and problem solving | Java |
 
 ### 🛠️ Skills
 
